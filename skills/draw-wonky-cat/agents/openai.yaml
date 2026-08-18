@@ -1,0 +1,4 @@
+interface:
+  display_name: "抽象猫咪手绘"
+  short_description: "从杂乱或遮挡照片中找准真猫，再画成粗笔抽象丑萌画"
+  default_prompt: "使用 $draw-wonky-cat 从照片中准确隔离真猫，保持遮挡与朝向，画成40%写实、60%抽象的粗笔丑萌画，并选择与毛色有反差且不重复模板的背景。"
